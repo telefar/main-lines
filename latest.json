@@ -1,66 +1,66 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-11-30",
-  "generated_at": "2026-12-01T07:20:16+08:00",
+  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-01T20:00:33+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 100,
-    "money_effect": "赚钱",
-    "stage": "主线明确",
-    "candidates": 12,
-    "soil_ok": true
+    "up_ratio": 6.3,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 3,
+    "soil_ok": false
   },
   "top5_names": [
-    "芯片",
-    "华为海思",
-    "存储芯片",
+    "稀土永磁",
+    "钴金属",
+    "MLCC概念",
     "智谱AI",
     "华为算力"
   ],
   "top5": [
     {
-      "name": "芯片",
-      "score": 66.1,
-      "pct": 6.11,
-      "fund_wan": 6961747.26,
-      "limit_up": 207,
-      "up_ratio": 97.8655,
+      "name": "稀土永磁",
+      "score": 93.7,
+      "pct": 3.91,
+      "fund_wan": 183137.77,
+      "limit_up": 11,
+      "up_ratio": 62.963,
       "stage": "发酵"
     },
     {
-      "name": "华为海思",
+      "name": "钴金属",
       "score": null,
-      "pct": 6.47,
-      "fund_wan": 846723.84,
-      "limit_up": 14,
-      "up_ratio": 96.8254,
-      "stage": "扩散"
+      "pct": 1.53,
+      "fund_wan": 178012.86,
+      "limit_up": 1,
+      "up_ratio": 62.1622,
+      "stage": "发酵"
     },
     {
-      "name": "存储芯片",
+      "name": "MLCC概念",
       "score": null,
-      "pct": 7.68,
-      "fund_wan": 2645632.72,
-      "limit_up": 25,
-      "up_ratio": 99.0148,
-      "stage": "扩散"
+      "pct": 1.75,
+      "fund_wan": -42939.07,
+      "limit_up": 1,
+      "up_ratio": 63.6364,
+      "stage": "发酵"
     },
     {
       "name": "智谱AI",
       "score": null,
-      "pct": 6.05,
-      "fund_wan": 320406.82,
-      "limit_up": 10,
-      "up_ratio": 100,
+      "pct": -2.52,
+      "fund_wan": -60280.31,
+      "limit_up": 1,
+      "up_ratio": 14.4928,
       "stage": "发酵"
     },
     {
       "name": "华为算力",
       "score": null,
-      "pct": 6.59,
-      "fund_wan": 643612.23,
-      "limit_up": 19,
-      "up_ratio": 97.5,
+      "pct": -2.1,
+      "fund_wan": 33128.84,
+      "limit_up": 2,
+      "up_ratio": 16.2393,
       "stage": "发酵"
     }
   ],
