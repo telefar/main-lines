@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-01",
+  "generated_at": "2026-12-01T20:00:33+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 6.3,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 3,
+    "soil_ok": false
+  },
+  "top5_names": [
+    "稀土永磁",
+    "钴金属",
+    "MLCC概念",
+    "智谱AI",
+    "华为算力"
+  ],
+  "top5": [
+    {
+      "name": "稀土永磁",
+      "score": 93.7,
+      "pct": 3.91,
+      "fund_wan": 183137.77,
+      "limit_up": 11,
+      "up_ratio": 62.963,
+      "stage": "发酵"
+    },
+    {
+      "name": "钴金属",
+      "score": null,
+      "pct": 1.53,
+      "fund_wan": 178012.86,
+      "limit_up": 1,
+      "up_ratio": 62.1622,
+      "stage": "发酵"
+    },
+    {
+      "name": "MLCC概念",
+      "score": null,
+      "pct": 1.75,
+      "fund_wan": -42939.07,
+      "limit_up": 1,
+      "up_ratio": 63.6364,
+      "stage": "发酵"
+    },
+    {
+      "name": "智谱AI",
+      "score": null,
+      "pct": -2.52,
+      "fund_wan": -60280.31,
+      "limit_up": 1,
+      "up_ratio": 14.4928,
+      "stage": "发酵"
+    },
+    {
+      "name": "华为算力",
+      "score": null,
+      "pct": -2.1,
+      "fund_wan": 33128.84,
+      "limit_up": 2,
+      "up_ratio": 16.2393,
+      "stage": "发酵"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
