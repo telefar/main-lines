@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-02",
+  "generated_at": "2026-12-02T23:30:32+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 95.9,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 9,
+    "soil_ok": true
+  },
+  "top5_names": [
+    "华为算力",
+    "信息安全",
+    "智慧政务",
+    "智谱AI",
+    "财税数字化"
+  ],
+  "top5": [
+    {
+      "name": "华为算力",
+      "score": 89,
+      "pct": 6.27,
+      "fund_wan": 33128.84,
+      "limit_up": 0,
+      "up_ratio": 96.7742,
+      "stage": "发酵"
+    },
+    {
+      "name": "信息安全",
+      "score": null,
+      "pct": 4.75,
+      "fund_wan": 98326.79,
+      "limit_up": 4,
+      "up_ratio": 95.3704,
+      "stage": "发酵"
+    },
+    {
+      "name": "智慧政务",
+      "score": null,
+      "pct": 4.48,
+      "fund_wan": 144055.1,
+      "limit_up": 0,
+      "up_ratio": 94.0367,
+      "stage": "发酵"
+    },
+    {
+      "name": "智谱AI",
+      "score": null,
+      "pct": 3.62,
+      "fund_wan": -60280.31,
+      "limit_up": 0,
+      "up_ratio": 92.9577,
+      "stage": "发酵"
+    },
+    {
+      "name": "财税数字化",
+      "score": null,
+      "pct": 4.19,
+      "fund_wan": -44558.42,
+      "limit_up": 0,
+      "up_ratio": 92.6471,
+      "stage": "发酵"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
