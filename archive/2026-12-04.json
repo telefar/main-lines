@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-04",
+  "generated_at": "2026-12-04T22:11:50+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 0.4,
+    "money_effect": "亏钱",
+    "stage": "退潮",
+    "candidates": 0,
+    "soil_ok": false
+  },
+  "top5_names": [
+    "量子科技",
+    "信息安全",
+    "互联金融",
+    "华为算力",
+    "财税数字化"
+  ],
+  "top5": [
+    {
+      "name": "量子科技",
+      "score": 76.9,
+      "pct": -1.11,
+      "fund_wan": -18932.03,
+      "limit_up": 15,
+      "up_ratio": 79.4872,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "信息安全",
+      "score": null,
+      "pct": -2.58,
+      "fund_wan": 98326.79,
+      "limit_up": 22,
+      "up_ratio": 70.9677,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "互联金融",
+      "score": null,
+      "pct": -2.73,
+      "fund_wan": 80760.82,
+      "limit_up": 14,
+      "up_ratio": 72.6829,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "华为算力",
+      "score": null,
+      "pct": -2.9,
+      "fund_wan": 33128.84,
+      "limit_up": 5,
+      "up_ratio": 18.8976,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "财税数字化",
+      "score": null,
+      "pct": -2.78,
+      "fund_wan": -44558.42,
+      "limit_up": 3,
+      "up_ratio": 19.1176,
+      "stage": "酝酿/弱势"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
