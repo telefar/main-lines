@@ -1,66 +1,66 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-04",
-  "generated_at": "2026-12-04T22:11:50+08:00",
+  "trade_date": "2026-12-07",
+  "generated_at": "2026-12-07T22:55:38+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 0.4,
+    "up_ratio": 9.3,
     "money_effect": "亏钱",
-    "stage": "退潮",
-    "candidates": 0,
+    "stage": "分歧（候选尚存）",
+    "candidates": 3,
     "soil_ok": false
   },
   "top5_names": [
-    "量子科技",
-    "信息安全",
-    "互联金融",
-    "华为算力",
-    "财税数字化"
+    "白酒概念",
+    "中特估",
+    "免税概念",
+    "跨境支付CIPS",
+    "数字货币"
   ],
   "top5": [
     {
-      "name": "量子科技",
-      "score": 76.9,
-      "pct": -1.11,
-      "fund_wan": -18932.03,
-      "limit_up": 15,
-      "up_ratio": 79.4872,
-      "stage": "酝酿/弱势"
-    },
-    {
-      "name": "信息安全",
-      "score": null,
-      "pct": -2.58,
-      "fund_wan": 98326.79,
-      "limit_up": 22,
-      "up_ratio": 70.9677,
-      "stage": "酝酿/弱势"
-    },
-    {
-      "name": "互联金融",
-      "score": null,
-      "pct": -2.73,
-      "fund_wan": 80760.82,
-      "limit_up": 14,
-      "up_ratio": 72.6829,
-      "stage": "酝酿/弱势"
-    },
-    {
-      "name": "华为算力",
-      "score": null,
-      "pct": -2.9,
-      "fund_wan": 33128.84,
-      "limit_up": 5,
-      "up_ratio": 18.8976,
-      "stage": "酝酿/弱势"
-    },
-    {
-      "name": "财税数字化",
-      "score": null,
-      "pct": -2.78,
-      "fund_wan": -44558.42,
+      "name": "白酒概念",
+      "score": 80.5,
+      "pct": 2.41,
+      "fund_wan": -78557.1,
       "limit_up": 3,
-      "up_ratio": 19.1176,
+      "up_ratio": 81.25,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "中特估",
+      "score": null,
+      "pct": 0.96,
+      "fund_wan": 109413.01,
+      "limit_up": 0,
+      "up_ratio": 76.8421,
+      "stage": "尾声（趋势走弱）"
+    },
+    {
+      "name": "免税概念",
+      "score": null,
+      "pct": 1.17,
+      "fund_wan": 175954.91,
+      "limit_up": 0,
+      "up_ratio": 71.7391,
+      "stage": "尾声（趋势走弱）"
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": -1.09,
+      "fund_wan": -35036.54,
+      "limit_up": 2,
+      "up_ratio": 32.4324,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "数字货币",
+      "score": null,
+      "pct": -1.35,
+      "fund_wan": 56258.84,
+      "limit_up": 3,
+      "up_ratio": 28.0,
       "stage": "酝酿/弱势"
     }
   ],
