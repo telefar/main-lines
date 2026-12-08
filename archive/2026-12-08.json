@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-08T22:24:53+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 99.3,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 11,
+    "soil_ok": true
+  },
+  "top5_names": [
+    "减速器",
+    "跨境电商",
+    "新能源车",
+    "跨境支付CIPS",
+    "财税数字化"
+  ],
+  "top5": [
+    {
+      "name": "减速器",
+      "score": 61.1,
+      "pct": 5.07,
+      "fund_wan": 197139.29,
+      "limit_up": 0,
+      "up_ratio": 99.3007,
+      "stage": "尾声（趋势走弱）"
+    },
+    {
+      "name": "跨境电商",
+      "score": null,
+      "pct": 3.76,
+      "fund_wan": 388326.09,
+      "limit_up": 5,
+      "up_ratio": 95.2663,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "新能源车",
+      "score": null,
+      "pct": 3.92,
+      "fund_wan": 640456.33,
+      "limit_up": 8,
+      "up_ratio": 95.4002,
+      "stage": "尾声（趋势走弱）"
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": 0.99,
+      "fund_wan": -35036.54,
+      "limit_up": 0,
+      "up_ratio": 63.5135,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "财税数字化",
+      "score": null,
+      "pct": 2.61,
+      "fund_wan": -44558.42,
+      "limit_up": 0,
+      "up_ratio": 85.2941,
+      "stage": "酝酿/弱势"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
