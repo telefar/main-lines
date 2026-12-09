@@ -1,66 +1,66 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-08",
-  "generated_at": "2026-12-08T22:24:53+08:00",
+  "trade_date": "2026-12-09",
+  "generated_at": "2026-12-09T22:10:02+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 99.3,
-    "money_effect": "赚钱",
-    "stage": "主线明确",
-    "candidates": 11,
-    "soil_ok": true
+    "up_ratio": 4.1,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 1,
+    "soil_ok": false
   },
   "top5_names": [
-    "减速器",
-    "跨境电商",
-    "新能源车",
+    "量子科技",
+    "海峡西岸",
+    "信息安全",
     "跨境支付CIPS",
-    "财税数字化"
+    "数字货币"
   ],
   "top5": [
     {
-      "name": "减速器",
-      "score": 61.1,
-      "pct": 5.07,
-      "fund_wan": 197139.29,
-      "limit_up": 0,
-      "up_ratio": 99.3007,
-      "stage": "尾声（趋势走弱）"
-    },
-    {
-      "name": "跨境电商",
-      "score": null,
-      "pct": 3.76,
-      "fund_wan": 388326.09,
-      "limit_up": 5,
-      "up_ratio": 95.2663,
+      "name": "量子科技",
+      "score": 70,
+      "pct": 1.34,
+      "fund_wan": -19535.69,
+      "limit_up": 6,
+      "up_ratio": 76.4706,
       "stage": "酝酿/弱势"
     },
     {
-      "name": "新能源车",
+      "name": "海峡西岸",
       "score": null,
-      "pct": 3.92,
-      "fund_wan": 640456.33,
-      "limit_up": 8,
-      "up_ratio": 95.4002,
+      "pct": -0.65,
+      "fund_wan": 397396.74,
+      "limit_up": 4,
+      "up_ratio": 92.2619,
       "stage": "尾声（趋势走弱）"
+    },
+    {
+      "name": "信息安全",
+      "score": null,
+      "pct": 0.48,
+      "fund_wan": 98326.79,
+      "limit_up": 7,
+      "up_ratio": 83.5616,
+      "stage": "酝酿/弱势"
     },
     {
       "name": "跨境支付CIPS",
       "score": null,
-      "pct": 0.99,
+      "pct": 0.75,
       "fund_wan": -35036.54,
-      "limit_up": 0,
-      "up_ratio": 63.5135,
+      "limit_up": 4,
+      "up_ratio": 53.3333,
       "stage": "酝酿/弱势"
     },
     {
-      "name": "财税数字化",
+      "name": "数字货币",
       "score": null,
-      "pct": 2.61,
-      "fund_wan": -44558.42,
-      "limit_up": 0,
-      "up_ratio": 85.2941,
+      "pct": 0.82,
+      "fund_wan": 56258.84,
+      "limit_up": 6,
+      "up_ratio": 48.4536,
       "stage": "酝酿/弱势"
     }
   ],
