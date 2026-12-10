@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-09",
-  "generated_at": "2026-12-09T22:10:02+08:00",
+  "trade_date": "2026-12-10",
+  "generated_at": "2026-12-10T22:10:02+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 4.1,
-    "money_effect": "亏钱",
-    "stage": "分歧（候选尚存）",
-    "candidates": 1,
-    "soil_ok": false
+    "up_ratio": 99.6,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 9,
+    "soil_ok": true
   },
   "top5_names": [
-    "量子科技",
-    "海峡西岸",
-    "信息安全",
+    "免税概念",
+    "旅游概念",
+    "预制菜",
     "跨境支付CIPS",
     "数字货币"
   ],
   "top5": [
     {
-      "name": "量子科技",
-      "score": 70,
-      "pct": 1.34,
-      "fund_wan": -19535.69,
-      "limit_up": 6,
-      "up_ratio": 76.4706,
-      "stage": "酝酿/弱势"
+      "name": "免税概念",
+      "score": 82.9,
+      "pct": 3.13,
+      "fund_wan": 175954.91,
+      "limit_up": 2,
+      "up_ratio": 95.9184,
+      "stage": "发酵"
     },
     {
-      "name": "海峡西岸",
+      "name": "旅游概念",
       "score": null,
-      "pct": -0.65,
-      "fund_wan": 397396.74,
-      "limit_up": 4,
-      "up_ratio": 92.2619,
-      "stage": "尾声（趋势走弱）"
-    },
-    {
-      "name": "信息安全",
-      "score": null,
-      "pct": 0.48,
-      "fund_wan": 98326.79,
+      "pct": 2.81,
+      "fund_wan": 267944.13,
       "limit_up": 7,
-      "up_ratio": 83.5616,
-      "stage": "酝酿/弱势"
+      "up_ratio": 95.2055,
+      "stage": "发酵"
+    },
+    {
+      "name": "预制菜",
+      "score": null,
+      "pct": 3.12,
+      "fund_wan": 107791.38,
+      "limit_up": 2,
+      "up_ratio": 98.1818,
+      "stage": "发酵"
     },
     {
       "name": "跨境支付CIPS",
       "score": null,
-      "pct": 0.75,
+      "pct": 1.62,
       "fund_wan": -35036.54,
-      "limit_up": 4,
-      "up_ratio": 53.3333,
-      "stage": "酝酿/弱势"
+      "limit_up": 0,
+      "up_ratio": 81.0811,
+      "stage": "分歧（高位震荡）"
     },
     {
       "name": "数字货币",
       "score": null,
-      "pct": 0.82,
+      "pct": 2.08,
       "fund_wan": 56258.84,
-      "limit_up": 6,
-      "up_ratio": 48.4536,
-      "stage": "酝酿/弱势"
+      "limit_up": 4,
+      "up_ratio": 81,
+      "stage": "分歧（高位震荡）"
     }
   ],
   "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
