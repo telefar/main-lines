@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-11",
+  "generated_at": "2026-12-11T22:25:05+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 0,
+    "money_effect": "亏钱",
+    "stage": "退潮",
+    "candidates": 0,
+    "soil_ok": false
+  },
+  "top5_names": [
+    "跨境电商",
+    "新能源车",
+    "免税概念",
+    "数字货币",
+    "跨境支付CIPS"
+  ],
+  "top5": [
+    {
+      "name": "跨境电商",
+      "score": 72.9,
+      "pct": 0,
+      "fund_wan": 388326.09,
+      "limit_up": 5,
+      "up_ratio": 91.3433,
+      "stage": null
+    },
+    {
+      "name": "新能源车",
+      "score": null,
+      "pct": 0,
+      "fund_wan": 640456.33,
+      "limit_up": 14,
+      "up_ratio": 82.4413,
+      "stage": null
+    },
+    {
+      "name": "免税概念",
+      "score": null,
+      "pct": 0,
+      "fund_wan": 175954.91,
+      "limit_up": 4,
+      "up_ratio": 72.9167,
+      "stage": null
+    },
+    {
+      "name": "数字货币",
+      "score": null,
+      "pct": 0,
+      "fund_wan": 56258.84,
+      "limit_up": 2,
+      "up_ratio": 24.2424,
+      "stage": null
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": 0,
+      "fund_wan": -35036.54,
+      "limit_up": 1,
+      "up_ratio": 27.7778,
+      "stage": null
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
