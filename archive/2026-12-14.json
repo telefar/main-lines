@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-14",
+  "generated_at": "2026-12-14T22:10:01+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 88.8,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 11,
+    "soil_ok": true
+  },
+  "top5_names": [
+    "猪肉",
+    "超临界发电",
+    "可控核聚变",
+    "水产品",
+    "跨境支付CIPS"
+  ],
+  "top5": [
+    {
+      "name": "猪肉",
+      "score": 84.6,
+      "pct": 2.31,
+      "fund_wan": 38492.1,
+      "limit_up": 1,
+      "up_ratio": 96.7742,
+      "stage": "发酵"
+    },
+    {
+      "name": "超临界发电",
+      "score": null,
+      "pct": 2.16,
+      "fund_wan": 57542.15,
+      "limit_up": 5,
+      "up_ratio": 88.764,
+      "stage": "发酵"
+    },
+    {
+      "name": "可控核聚变",
+      "score": null,
+      "pct": 1.74,
+      "fund_wan": 242147.14,
+      "limit_up": 2,
+      "up_ratio": 83.8983,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "水产品",
+      "score": null,
+      "pct": 0.87,
+      "fund_wan": -2973.04,
+      "limit_up": 1,
+      "up_ratio": 50,
+      "stage": "分歧（高位震荡）"
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": -0.34,
+      "fund_wan": -35036.54,
+      "limit_up": 0,
+      "up_ratio": 44,
+      "stage": "分歧（高位震荡）"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
