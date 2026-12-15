@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-15",
+  "generated_at": "2026-12-15T22:10:08+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 27.1,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 11,
+    "soil_ok": false
+  },
+  "top5_names": [
+    "减速器",
+    "华为汽车",
+    "特斯拉概念",
+    "水产品",
+    "跨境支付CIPS"
+  ],
+  "top5": [
+    {
+      "name": "减速器",
+      "score": 85.2,
+      "pct": 1.44,
+      "fund_wan": 197139.29,
+      "limit_up": 3,
+      "up_ratio": 73.0496,
+      "stage": "发酵"
+    },
+    {
+      "name": "华为汽车",
+      "score": null,
+      "pct": 0.84,
+      "fund_wan": 348906.4,
+      "limit_up": 3,
+      "up_ratio": 64.3678,
+      "stage": "发酵"
+    },
+    {
+      "name": "特斯拉概念",
+      "score": null,
+      "pct": 0.83,
+      "fund_wan": 473519.83,
+      "limit_up": 4,
+      "up_ratio": 65.7795,
+      "stage": "发酵"
+    },
+    {
+      "name": "水产品",
+      "score": null,
+      "pct": -3.9,
+      "fund_wan": -2973.04,
+      "limit_up": 1,
+      "up_ratio": 16.6667,
+      "stage": "扩散"
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": -2.74,
+      "fund_wan": -35036.54,
+      "limit_up": 0,
+      "up_ratio": 8.2192,
+      "stage": "酝酿/弱势"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
