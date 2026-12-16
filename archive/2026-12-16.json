@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-16",
+  "generated_at": "2026-12-16T21:14:38+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 28.6,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 6,
+    "soil_ok": false
+  },
+  "top5_names": [
+    "锂矿",
+    "减速器",
+    "特斯拉概念",
+    "水产品",
+    "跨境支付CIPS"
+  ],
+  "top5": [
+    {
+      "name": "锂矿",
+      "score": 71.7,
+      "pct": 1.04,
+      "fund_wan": 327398.62,
+      "limit_up": 2,
+      "up_ratio": 65.3061,
+      "stage": "发酵"
+    },
+    {
+      "name": "减速器",
+      "score": null,
+      "pct": 0.92,
+      "fund_wan": 197139.29,
+      "limit_up": 3,
+      "up_ratio": 60.4317,
+      "stage": "扩散"
+    },
+    {
+      "name": "特斯拉概念",
+      "score": null,
+      "pct": 0.6,
+      "fund_wan": 473519.83,
+      "limit_up": 3,
+      "up_ratio": 65.7795,
+      "stage": "发酵"
+    },
+    {
+      "name": "水产品",
+      "score": null,
+      "pct": -2.41,
+      "fund_wan": -2973.04,
+      "limit_up": 0,
+      "up_ratio": 16.6667,
+      "stage": "退潮"
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": 0.17,
+      "fund_wan": -35036.54,
+      "limit_up": 1,
+      "up_ratio": 47.8873,
+      "stage": "退潮"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
