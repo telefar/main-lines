@@ -1,66 +1,66 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-16",
-  "generated_at": "2026-12-16T21:14:38+08:00",
+  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-17T22:10:36+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 28.6,
-    "money_effect": "亏钱",
-    "stage": "分歧（候选尚存）",
-    "candidates": 6,
-    "soil_ok": false
+    "up_ratio": 64.7,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 9,
+    "soil_ok": true
   },
   "top5_names": [
-    "锂矿",
+    "数字水印",
+    "电子身份证",
+    "星闪概念",
     "减速器",
-    "特斯拉概念",
-    "水产品",
-    "跨境支付CIPS"
+    "水产品"
   ],
   "top5": [
     {
-      "name": "锂矿",
-      "score": 71.7,
-      "pct": 1.04,
-      "fund_wan": 327398.62,
+      "name": "数字水印",
+      "score": 92.8,
+      "pct": 2.25,
+      "fund_wan": 37024.12,
       "limit_up": 2,
-      "up_ratio": 65.3061,
-      "stage": "发酵"
+      "up_ratio": 80,
+      "stage": "退潮"
+    },
+    {
+      "name": "电子身份证",
+      "score": null,
+      "pct": 2.48,
+      "fund_wan": 1815.46,
+      "limit_up": 1,
+      "up_ratio": 90.6977,
+      "stage": "退潮"
+    },
+    {
+      "name": "星闪概念",
+      "score": null,
+      "pct": 1.99,
+      "fund_wan": 25834.37,
+      "limit_up": 3,
+      "up_ratio": 75.7576,
+      "stage": "扩散"
     },
     {
       "name": "减速器",
       "score": null,
-      "pct": 0.92,
+      "pct": 1.15,
       "fund_wan": 197139.29,
       "limit_up": 3,
-      "up_ratio": 60.4317,
+      "up_ratio": 70.073,
       "stage": "扩散"
-    },
-    {
-      "name": "特斯拉概念",
-      "score": null,
-      "pct": 0.6,
-      "fund_wan": 473519.83,
-      "limit_up": 3,
-      "up_ratio": 65.7795,
-      "stage": "发酵"
     },
     {
       "name": "水产品",
       "score": null,
-      "pct": -2.41,
+      "pct": -0.04,
       "fund_wan": -2973.04,
-      "limit_up": 0,
-      "up_ratio": 16.6667,
-      "stage": "退潮"
-    },
-    {
-      "name": "跨境支付CIPS",
-      "score": null,
-      "pct": 0.17,
-      "fund_wan": -35036.54,
       "limit_up": 1,
-      "up_ratio": 47.8873,
+      "up_ratio": 54.5455,
       "stage": "退潮"
     }
   ],
