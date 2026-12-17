@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-17T22:10:36+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 64.7,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 9,
+    "soil_ok": true
+  },
+  "top5_names": [
+    "数字水印",
+    "电子身份证",
+    "星闪概念",
+    "减速器",
+    "水产品"
+  ],
+  "top5": [
+    {
+      "name": "数字水印",
+      "score": 92.8,
+      "pct": 2.25,
+      "fund_wan": 37024.12,
+      "limit_up": 2,
+      "up_ratio": 80,
+      "stage": "退潮"
+    },
+    {
+      "name": "电子身份证",
+      "score": null,
+      "pct": 2.48,
+      "fund_wan": 1815.46,
+      "limit_up": 1,
+      "up_ratio": 90.6977,
+      "stage": "退潮"
+    },
+    {
+      "name": "星闪概念",
+      "score": null,
+      "pct": 1.99,
+      "fund_wan": 25834.37,
+      "limit_up": 3,
+      "up_ratio": 75.7576,
+      "stage": "扩散"
+    },
+    {
+      "name": "减速器",
+      "score": null,
+      "pct": 1.15,
+      "fund_wan": 197139.29,
+      "limit_up": 3,
+      "up_ratio": 70.073,
+      "stage": "扩散"
+    },
+    {
+      "name": "水产品",
+      "score": null,
+      "pct": -0.04,
+      "fund_wan": -2973.04,
+      "limit_up": 1,
+      "up_ratio": 54.5455,
+      "stage": "退潮"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
