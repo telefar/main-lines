@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-22",
+  "generated_at": "2026-12-22T07:08:45+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 99.3,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 8,
+    "soil_ok": true
+  },
+  "top5_names": [
+    "数字水印",
+    "电子身份证",
+    "智慧政务",
+    "减速器",
+    "数字货币"
+  ],
+  "top5": [
+    {
+      "name": "数字水印",
+      "score": 97.7,
+      "pct": 5.99,
+      "fund_wan": 37024.12,
+      "limit_up": 5,
+      "up_ratio": 100,
+      "stage": "扩散"
+    },
+    {
+      "name": "电子身份证",
+      "score": null,
+      "pct": 6.6,
+      "fund_wan": 1815.46,
+      "limit_up": 7,
+      "up_ratio": 100,
+      "stage": "扩散"
+    },
+    {
+      "name": "智慧政务",
+      "score": null,
+      "pct": 5.47,
+      "fund_wan": 144055.1,
+      "limit_up": 21,
+      "up_ratio": 97.7477,
+      "stage": "扩散"
+    },
+    {
+      "name": "减速器",
+      "score": null,
+      "pct": 3.47,
+      "fund_wan": 197139.29,
+      "limit_up": 4,
+      "up_ratio": 96.5035,
+      "stage": "扩散"
+    },
+    {
+      "name": "数字货币",
+      "score": null,
+      "pct": 5.94,
+      "fund_wan": 56258.84,
+      "limit_up": 14,
+      "up_ratio": 94.0594,
+      "stage": "扩散"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
