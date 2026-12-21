@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-18",
-  "generated_at": "2026-12-19T20:54:04+08:00",
+  "trade_date": "2026-12-21",
+  "generated_at": "2026-12-21T21:25:04+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 15.2,
-    "money_effect": "亏钱",
-    "stage": "分歧（候选尚存）",
-    "candidates": 5,
-    "soil_ok": false
+    "up_ratio": 99.3,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 7,
+    "soil_ok": true
   },
   "top5_names": [
-    "海南自贸",
-    "水产品",
-    "免税概念",
-    "减速器",
-    "人形机器人"
+    "数字水印",
+    "电子身份证",
+    "智慧政务",
+    "数字货币",
+    "财税数字化"
   ],
   "top5": [
     {
-      "name": "海南自贸",
-      "score": 77.3,
-      "pct": 3.19,
-      "fund_wan": 148247.01,
-      "limit_up": 10,
-      "up_ratio": 72.3404,
-      "stage": "酝酿/弱势"
+      "name": "数字水印",
+      "score": 98.2,
+      "pct": 5.99,
+      "fund_wan": 37024.12,
+      "limit_up": 5,
+      "up_ratio": 100,
+      "stage": "扩散"
     },
     {
-      "name": "水产品",
+      "name": "电子身份证",
       "score": null,
-      "pct": 1.87,
-      "fund_wan": -2973.04,
-      "limit_up": 3,
-      "up_ratio": 63.6364,
-      "stage": "退潮"
+      "pct": 6.6,
+      "fund_wan": 1815.46,
+      "limit_up": 7,
+      "up_ratio": 100,
+      "stage": "扩散"
     },
     {
-      "name": "免税概念",
+      "name": "智慧政务",
       "score": null,
-      "pct": 1.07,
-      "fund_wan": 175954.91,
-      "limit_up": 4,
-      "up_ratio": 65.2174,
-      "stage": "酝酿/弱势"
+      "pct": 5.47,
+      "fund_wan": 144055.1,
+      "limit_up": 21,
+      "up_ratio": 97.7477,
+      "stage": "扩散"
     },
     {
-      "name": "减速器",
+      "name": "数字货币",
       "score": null,
-      "pct": -1.8,
-      "fund_wan": 197139.29,
-      "limit_up": 2,
-      "up_ratio": 20.2797,
-      "stage": "分歧（高位震荡）"
+      "pct": 5.94,
+      "fund_wan": 56258.84,
+      "limit_up": 14,
+      "up_ratio": 94.0594,
+      "stage": "扩散"
     },
     {
-      "name": "人形机器人",
+      "name": "财税数字化",
       "score": null,
-      "pct": -2.07,
-      "fund_wan": 145861.75,
-      "limit_up": 4,
-      "up_ratio": 13.6986,
-      "stage": "分歧（高位震荡）"
+      "pct": 6.18,
+      "fund_wan": -44558.42,
+      "limit_up": 9,
+      "up_ratio": 94.1176,
+      "stage": "扩散"
     }
   ],
   "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
