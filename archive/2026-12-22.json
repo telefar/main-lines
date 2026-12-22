@@ -1,66 +1,66 @@
 {
   "schema_version": 1,
   "trade_date": "2026-12-22",
-  "generated_at": "2026-12-22T07:08:45+08:00",
+  "generated_at": "2026-12-22T22:10:01+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 99.3,
-    "money_effect": "赚钱",
-    "stage": "主线明确",
-    "candidates": 8,
-    "soil_ok": true
+    "up_ratio": 4.1,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 3,
+    "soil_ok": false
   },
   "top5_names": [
-    "数字水印",
-    "电子身份证",
-    "智慧政务",
+    "特斯拉概念",
+    "新能源车",
+    "跨境电商",
     "减速器",
-    "数字货币"
+    "跨境支付CIPS"
   ],
   "top5": [
     {
-      "name": "数字水印",
-      "score": 97.7,
-      "pct": 5.99,
-      "fund_wan": 37024.12,
-      "limit_up": 5,
-      "up_ratio": 100,
-      "stage": "扩散"
-    },
-    {
-      "name": "电子身份证",
-      "score": null,
-      "pct": 6.6,
-      "fund_wan": 1815.46,
+      "name": "特斯拉概念",
+      "score": 92.6,
+      "pct": -0.97,
+      "fund_wan": 473519.83,
       "limit_up": 7,
-      "up_ratio": 100,
-      "stage": "扩散"
+      "up_ratio": 92.963,
+      "stage": "分歧（高位震荡）"
     },
     {
-      "name": "智慧政务",
+      "name": "新能源车",
       "score": null,
-      "pct": 5.47,
-      "fund_wan": 144055.1,
-      "limit_up": 21,
-      "up_ratio": 97.7477,
-      "stage": "扩散"
+      "pct": -1.37,
+      "fund_wan": 640456.33,
+      "limit_up": 16,
+      "up_ratio": 91.0846,
+      "stage": "分歧（高位震荡）"
+    },
+    {
+      "name": "跨境电商",
+      "score": null,
+      "pct": -1.48,
+      "fund_wan": 388326.09,
+      "limit_up": 6,
+      "up_ratio": 88.6905,
+      "stage": "分歧（高位震荡）"
     },
     {
       "name": "减速器",
       "score": null,
-      "pct": 3.47,
+      "pct": 0.25,
       "fund_wan": 197139.29,
-      "limit_up": 4,
-      "up_ratio": 96.5035,
-      "stage": "扩散"
+      "limit_up": 3,
+      "up_ratio": 46.8085,
+      "stage": "分歧（高位震荡）"
     },
     {
-      "name": "数字货币",
+      "name": "跨境支付CIPS",
       "score": null,
-      "pct": 5.94,
-      "fund_wan": 56258.84,
-      "limit_up": 14,
-      "up_ratio": 94.0594,
+      "pct": -2.41,
+      "fund_wan": -35036.54,
+      "limit_up": 1,
+      "up_ratio": 24,
       "stage": "扩散"
     }
   ],
