@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-22",
-  "generated_at": "2026-12-22T22:10:01+08:00",
+  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-23T21:20:46+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 4.1,
+    "up_ratio": 0.7,
     "money_effect": "亏钱",
-    "stage": "分歧（候选尚存）",
-    "candidates": 3,
+    "stage": "退潮",
+    "candidates": 0,
     "soil_ok": false
   },
   "top5_names": [
-    "特斯拉概念",
-    "新能源车",
-    "跨境电商",
+    "中特估",
+    "水产品",
+    "通达信88",
     "减速器",
-    "跨境支付CIPS"
+    "工业母机"
   ],
   "top5": [
     {
-      "name": "特斯拉概念",
-      "score": 92.6,
-      "pct": -0.97,
-      "fund_wan": 473519.83,
-      "limit_up": 7,
-      "up_ratio": 92.963,
-      "stage": "分歧（高位震荡）"
+      "name": "中特估",
+      "score": 70.8,
+      "pct": -0.11,
+      "fund_wan": 109413.01,
+      "limit_up": 0,
+      "up_ratio": 51.0638,
+      "stage": "发酵"
     },
     {
-      "name": "新能源车",
+      "name": "水产品",
       "score": null,
-      "pct": -1.37,
-      "fund_wan": 640456.33,
-      "limit_up": 16,
-      "up_ratio": 91.0846,
-      "stage": "分歧（高位震荡）"
+      "pct": 0.31,
+      "fund_wan": -2973.04,
+      "limit_up": 0,
+      "up_ratio": 41.6667,
+      "stage": "发酵"
     },
     {
-      "name": "跨境电商",
+      "name": "通达信88",
       "score": null,
-      "pct": -1.48,
-      "fund_wan": 388326.09,
-      "limit_up": 6,
-      "up_ratio": 88.6905,
-      "stage": "分歧（高位震荡）"
+      "pct": -0.24,
+      "fund_wan": 216138.51,
+      "limit_up": 0,
+      "up_ratio": 46.5116,
+      "stage": "酝酿/弱势"
     },
     {
       "name": "减速器",
       "score": null,
-      "pct": 0.25,
+      "pct": -2.72,
       "fund_wan": 197139.29,
-      "limit_up": 3,
-      "up_ratio": 46.8085,
-      "stage": "分歧（高位震荡）"
+      "limit_up": 2,
+      "up_ratio": 7.6923,
+      "stage": "退潮"
     },
     {
-      "name": "跨境支付CIPS",
+      "name": "工业母机",
       "score": null,
-      "pct": -2.41,
-      "fund_wan": -35036.54,
-      "limit_up": 1,
-      "up_ratio": 24,
-      "stage": "扩散"
+      "pct": -2.46,
+      "fund_wan": 88608.9,
+      "limit_up": 0,
+      "up_ratio": 15.4472,
+      "stage": "退潮"
     }
   ],
   "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
