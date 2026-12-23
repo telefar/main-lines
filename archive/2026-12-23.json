@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-23",
+  "generated_at": "2026-12-23T21:20:46+08:00",
+  "source": "auto",
+  "market": {
+    "up_ratio": 0.7,
+    "money_effect": "亏钱",
+    "stage": "退潮",
+    "candidates": 0,
+    "soil_ok": false
+  },
+  "top5_names": [
+    "中特估",
+    "水产品",
+    "通达信88",
+    "减速器",
+    "工业母机"
+  ],
+  "top5": [
+    {
+      "name": "中特估",
+      "score": 70.8,
+      "pct": -0.11,
+      "fund_wan": 109413.01,
+      "limit_up": 0,
+      "up_ratio": 51.0638,
+      "stage": "发酵"
+    },
+    {
+      "name": "水产品",
+      "score": null,
+      "pct": 0.31,
+      "fund_wan": -2973.04,
+      "limit_up": 0,
+      "up_ratio": 41.6667,
+      "stage": "发酵"
+    },
+    {
+      "name": "通达信88",
+      "score": null,
+      "pct": -0.24,
+      "fund_wan": 216138.51,
+      "limit_up": 0,
+      "up_ratio": 46.5116,
+      "stage": "酝酿/弱势"
+    },
+    {
+      "name": "减速器",
+      "score": null,
+      "pct": -2.72,
+      "fund_wan": 197139.29,
+      "limit_up": 2,
+      "up_ratio": 7.6923,
+      "stage": "退潮"
+    },
+    {
+      "name": "工业母机",
+      "score": null,
+      "pct": -2.46,
+      "fund_wan": 88608.9,
+      "limit_up": 0,
+      "up_ratio": 15.4472,
+      "stage": "退潮"
+    }
+  ],
+  "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
+}
