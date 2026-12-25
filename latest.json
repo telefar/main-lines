@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-23",
-  "generated_at": "2026-12-23T21:20:46+08:00",
+  "trade_date": "2026-12-25",
+  "generated_at": "2026-12-25T21:18:50+08:00",
   "source": "auto",
   "market": {
     "up_ratio": 0.7,
@@ -11,57 +11,57 @@
     "soil_ok": false
   },
   "top5_names": [
-    "中特估",
-    "水产品",
-    "通达信88",
+    "特斯拉概念",
+    "稀土永磁",
+    "新能源车",
     "减速器",
-    "工业母机"
+    "跨境支付CIPS"
   ],
   "top5": [
     {
-      "name": "中特估",
-      "score": 70.8,
-      "pct": -0.11,
-      "fund_wan": 109413.01,
-      "limit_up": 0,
-      "up_ratio": 51.0638,
-      "stage": "发酵"
+      "name": "特斯拉概念",
+      "score": 83.9,
+      "pct": -3.68,
+      "fund_wan": 473519.83,
+      "limit_up": 4,
+      "up_ratio": 79.3233,
+      "stage": "尾声（趋势走弱）"
     },
     {
-      "name": "水产品",
+      "name": "稀土永磁",
       "score": null,
-      "pct": 0.31,
-      "fund_wan": -2973.04,
-      "limit_up": 0,
-      "up_ratio": 41.6667,
-      "stage": "发酵"
-    },
-    {
-      "name": "通达信88",
-      "score": null,
-      "pct": -0.24,
-      "fund_wan": 216138.51,
-      "limit_up": 0,
-      "up_ratio": 46.5116,
+      "pct": -0.16,
+      "fund_wan": 183137.77,
+      "limit_up": 1,
+      "up_ratio": 59.2593,
       "stage": "酝酿/弱势"
+    },
+    {
+      "name": "新能源车",
+      "score": null,
+      "pct": -3.72,
+      "fund_wan": 640456.33,
+      "limit_up": 9,
+      "up_ratio": 73.4093,
+      "stage": "尾声（趋势走弱）"
     },
     {
       "name": "减速器",
       "score": null,
-      "pct": -2.72,
+      "pct": -4.64,
       "fund_wan": 197139.29,
-      "limit_up": 2,
-      "up_ratio": 7.6923,
-      "stage": "退潮"
+      "limit_up": 0,
+      "up_ratio": 6.25,
+      "stage": "酝酿/弱势"
     },
     {
-      "name": "工业母机",
+      "name": "跨境支付CIPS",
       "score": null,
-      "pct": -2.46,
-      "fund_wan": 88608.9,
-      "limit_up": 0,
-      "up_ratio": 15.4472,
-      "stage": "退潮"
+      "pct": -0.92,
+      "fund_wan": -35036.54,
+      "limit_up": 2,
+      "up_ratio": 37.8378,
+      "stage": "酝酿/弱势"
     }
   ],
   "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
