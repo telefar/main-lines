@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
   "trade_date": "2026-12-29",
-  "generated_at": "2026-12-29T07:19:34+08:00",
+  "generated_at": "2026-12-29T22:10:08+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 20.4,
-    "money_effect": "亏钱",
-    "stage": "分歧（候选尚存）",
-    "candidates": 4,
-    "soil_ok": false
+    "up_ratio": 82.2,
+    "money_effect": "赚钱",
+    "stage": "主线明确",
+    "candidates": 8,
+    "soil_ok": true
   },
   "top5_names": [
-    "种业",
-    "中特估",
-    "稀缺资源",
+    "数字水印",
+    "电子身份证",
+    "数字货币",
     "跨境支付CIPS",
-    "电子身份证"
+    "信息安全"
   ],
   "top5": [
     {
-      "name": "种业",
-      "score": 72.5,
-      "pct": 2.28,
-      "fund_wan": -1360.31,
-      "limit_up": 1,
-      "up_ratio": 84.6154,
-      "stage": "尾声（趋势走弱）"
-    },
-    {
-      "name": "中特估",
-      "score": null,
-      "pct": 0.74,
-      "fund_wan": 109413.01,
-      "limit_up": 0,
-      "up_ratio": 72.3404,
+      "name": "数字水印",
+      "score": 91.4,
+      "pct": 4.69,
+      "fund_wan": 37024.12,
+      "limit_up": 5,
+      "up_ratio": 93.3333,
       "stage": "发酵"
-    },
-    {
-      "name": "稀缺资源",
-      "score": null,
-      "pct": 0.21,
-      "fund_wan": 262379.93,
-      "limit_up": 3,
-      "up_ratio": 51.6667,
-      "stage": "尾声（趋势走弱）"
-    },
-    {
-      "name": "跨境支付CIPS",
-      "score": null,
-      "pct": -0.73,
-      "fund_wan": -35036.54,
-      "limit_up": 2,
-      "up_ratio": 36,
-      "stage": "酝酿/弱势"
     },
     {
       "name": "电子身份证",
       "score": null,
-      "pct": -1.22,
+      "pct": 5.17,
       "fund_wan": 1815.46,
-      "limit_up": 0,
-      "up_ratio": 27.907,
-      "stage": "酝酿/弱势"
+      "limit_up": 5,
+      "up_ratio": 97.7273,
+      "stage": "扩散"
+    },
+    {
+      "name": "数字货币",
+      "score": null,
+      "pct": 4.19,
+      "fund_wan": 56258.84,
+      "limit_up": 9,
+      "up_ratio": 92.9293,
+      "stage": "发酵"
+    },
+    {
+      "name": "跨境支付CIPS",
+      "score": null,
+      "pct": 3.82,
+      "fund_wan": -35036.54,
+      "limit_up": 5,
+      "up_ratio": 93.1507,
+      "stage": "发酵"
+    },
+    {
+      "name": "信息安全",
+      "score": null,
+      "pct": 4.83,
+      "fund_wan": 98326.79,
+      "limit_up": 6,
+      "up_ratio": 93.3333,
+      "stage": "发酵"
     }
   ],
   "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
