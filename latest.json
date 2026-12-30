@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-29",
-  "generated_at": "2026-12-29T22:10:08+08:00",
+  "trade_date": "2026-12-30",
+  "generated_at": "2026-12-30T22:45:51+08:00",
   "source": "auto",
   "market": {
-    "up_ratio": 82.2,
-    "money_effect": "赚钱",
-    "stage": "主线明确",
-    "candidates": 8,
-    "soil_ok": true
+    "up_ratio": 6.7,
+    "money_effect": "亏钱",
+    "stage": "分歧（候选尚存）",
+    "candidates": 6,
+    "soil_ok": false
   },
   "top5_names": [
-    "数字水印",
-    "电子身份证",
-    "数字货币",
+    "中特估",
+    "钴金属",
+    "通达信88",
     "跨境支付CIPS",
-    "信息安全"
+    "电子身份证"
   ],
   "top5": [
     {
-      "name": "数字水印",
-      "score": 91.4,
-      "pct": 4.69,
-      "fund_wan": 37024.12,
-      "limit_up": 5,
-      "up_ratio": 93.3333,
+      "name": "中特估",
+      "score": 86,
+      "pct": 1.7,
+      "fund_wan": 109413.01,
+      "limit_up": 1,
+      "up_ratio": 89.6907,
       "stage": "发酵"
     },
     {
-      "name": "电子身份证",
+      "name": "钴金属",
       "score": null,
-      "pct": 5.17,
-      "fund_wan": 1815.46,
-      "limit_up": 5,
-      "up_ratio": 97.7273,
-      "stage": "扩散"
+      "pct": 0.71,
+      "fund_wan": 178012.86,
+      "limit_up": 1,
+      "up_ratio": 66.6667,
+      "stage": "尾声（趋势走弱）"
     },
     {
-      "name": "数字货币",
+      "name": "通达信88",
       "score": null,
-      "pct": 4.19,
-      "fund_wan": 56258.84,
-      "limit_up": 9,
-      "up_ratio": 92.9293,
+      "pct": 1.34,
+      "fund_wan": 216138.51,
+      "limit_up": 0,
+      "up_ratio": 67.8161,
       "stage": "发酵"
     },
     {
       "name": "跨境支付CIPS",
       "score": null,
-      "pct": 3.82,
+      "pct": -0.36,
       "fund_wan": -35036.54,
-      "limit_up": 5,
-      "up_ratio": 93.1507,
-      "stage": "发酵"
+      "limit_up": 3,
+      "up_ratio": 43.2432,
+      "stage": "酝酿/弱势"
     },
     {
-      "name": "信息安全",
+      "name": "电子身份证",
       "score": null,
-      "pct": 4.83,
-      "fund_wan": 98326.79,
-      "limit_up": 6,
-      "up_ratio": 93.3333,
-      "stage": "发酵"
+      "pct": -1.54,
+      "fund_wan": 1815.46,
+      "limit_up": 3,
+      "up_ratio": 23.2558,
+      "stage": "酝酿/弱势"
     }
   ],
   "disclaimer": "程序自动生成，仅供参考，不构成投资建议"
