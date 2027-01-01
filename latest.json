@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "trade_date": "2026-12-31",
-  "generated_at": "2026-12-31T20:45:23+08:00",
+  "trade_date": "2027-01-01",
+  "generated_at": "2027-01-01T15:12:48+08:00",
   "source": "auto",
   "market": {
     "up_ratio": 99.6,
@@ -15,12 +15,12 @@
     "电子身份证",
     "数字货币",
     "跨境支付CIPS",
-    "中特估"
+    "信息安全"
   ],
   "top5": [
     {
       "name": "数字水印",
-      "score": 97.8,
+      "score": 98.6,
       "pct": 6.63,
       "fund_wan": 37024.12,
       "limit_up": 6,
@@ -55,12 +55,12 @@
       "stage": "扩散"
     },
     {
-      "name": "中特估",
+      "name": "信息安全",
       "score": null,
-      "pct": 0.77,
-      "fund_wan": 109413.01,
-      "limit_up": 0,
-      "up_ratio": 68.0851,
+      "pct": 7.06,
+      "fund_wan": 98326.79,
+      "limit_up": 17,
+      "up_ratio": 32.1244,
       "stage": "发酵"
     }
   ],
